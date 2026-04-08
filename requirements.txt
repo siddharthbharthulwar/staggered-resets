@@ -1,0 +1,16 @@
+# Core numerical stack
+numpy>=1.24
+matplotlib>=3.8
+
+# Deep learning
+torch>=2.2
+
+# RL + CLI utilities
+gymnasium>=0.29
+tyro>=0.8
+tqdm>=4.66
+
+# ManiSkill PPO script dependencies
+tensordict>=0.4
+mani_skill
+wandb>=0.17
